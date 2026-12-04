@@ -255,6 +255,10 @@ const EVERYDAY: Record<string, Row> = {
   "chow mein noodles": [2.49, 3, "cup", 0.5], "diced tomatoes with green chiles": [1.49, 10, "oz", 1], "dr pepper": [1.29, 12, "oz", 1],
   "elbow macaroni": [1.29, 16, "oz", 0.75], "frozen meatballs": [5.49, 16, "oz", 1], "ranch dressing": [3.49, 1.5, "cup", 0.3],
   "red enchilada sauce": [2.49, 10, "oz", 1], "water chestnuts": [1.99, 8, "oz", 1], "taco seasoning mix": [1.29, 1, "oz", 1],
+  "chicken bouillon": [3.99, 1, "cup", 0.1], "cottage cheese": [3.49, 2, "cup", 1], "diced green chiles": [1.29, 4, "oz", 1],
+  "lemon juice": [2.49, 2, "cup", 0.2], "mandarin oranges": [1.69, 11, "oz", 1], "pickled jalapeños": [2.49, 1.5, "cup", 0.5],
+  "pumpkin puree": [1.99, 15, "oz", 1], "salad greens": [2.99, 5, "oz", 1], "sliced black olives": [1.49, 2.25, "oz", 1],
+  "tomato paste": [0.99, 6, "oz", 1], "tomato sauce": [0.89, 8, "oz", 1],
 };
 for (const [k, v] of Object.entries(EVERYDAY)) PRICES[k] ??= v;
 
